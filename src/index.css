@@ -1,0 +1,168 @@
+
+:root {
+  --blue: #2563eb;
+  --red: #dc2626;
+  --green: #16a34a;
+  --amber: #d97706;
+  --navy: #1e293b;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f1f5f9;
+  color: var(--navy);
+  margin: 0;
+}
+
+/* Bootstrap primary buttons */
+.btn-primary {
+  --bs-btn-bg: #2563eb;
+  --bs-btn-border-color: #2563eb;
+  --bs-btn-hover-bg: #1d4ed8;
+  --bs-btn-hover-border-color: #1d4ed8;
+  --bs-btn-active-bg: #1e40af;
+  --bs-btn-active-border-color: #1e40af;
+  --bs-btn-disabled-bg: #2563eb;
+  --bs-btn-disabled-border-color: #2563eb;
+}
+
+/* Layout */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 230px;
+  flex-shrink: 0;
+  background: var(--navy);
+  padding: 20px 12px;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+}
+
+.brand {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.3rem;
+  padding: 0 12px 20px;
+}
+
+.side-link {
+  display: block;
+  width: 100%;
+  color: #cbd5e1;
+  padding: 10px 14px;
+  margin-bottom: 4px;
+  border: none;
+  border-radius: 8px;
+  background: none;
+  text-align: left;
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.side-link:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.side-link.active {
+  background: var(--blue);
+  color: #fff;
+}
+
+.logout {
+  margin-top: auto;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  padding: 24px;
+}
+
+.topbar {
+  margin-bottom: 20px;
+}
+
+/* Cards and amounts */
+.stat-card {
+  border: none;
+  border-left: 5px solid var(--blue);
+  border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.stat-card.red {
+  border-left-color: var(--red);
+}
+
+.stat-card.green {
+  border-left-color: var(--green);
+}
+
+.stat-card.amber {
+  border-left-color: var(--amber);
+}
+
+.amount-credit {
+  color: var(--red);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.amount-payment {
+  color: var(--green);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.login-left {
+  background: var(--blue);
+}
+
+/* Phone screens */
+@media (max-width: 767px) {
+  .app-shell {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: static;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px;
+    padding: 10px;
+  }
+
+  .sidebar .nav {
+    flex-direction: row !important;
+    flex-wrap: wrap;
+  }
+
+  .brand {
+    padding: 0 10px 0 4px;
+  }
+
+  .side-link {
+    width: auto;
+    margin: 0;
+    padding: 8px 10px;
+  }
+
+  .logout {
+    margin-top: 0;
+    margin-left: auto;
+  }
+
+  .content {
+    padding: 14px;
+  }
+}
